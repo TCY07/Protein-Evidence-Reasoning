@@ -1,0 +1,20 @@
+# PLM Stage2 蒸馏 teacher 模型 API 配置（OpenAI 兼容接口）。
+#
+# 复制为 configs/distill_api.yaml 并填写 base_url 与 api_key 后即可运行
+# scripts/data/build_train_data.sh。真实配置文件含密钥，已被 .gitignore 忽略。
+
+# 模型 ID
+model: "qwen3.7-flash"
+
+# OpenAI 兼容接口地址（须与 api_key 所属地域一致）
+base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
+
+# API Key（形如 sk-...）
+api_key: "sk-REPLACE_ME"
+
+# batch 批处理参数（DashScope OpenAI 兼容批处理，半价、异步、不占本地并发）
+batch:
+  size: 20000              # 每批请求数（单文件上限 50000）
+  completion_window: 24h   # 完成窗口（DashScope 最小值 24h，无法更小）
+  poll_interval: 60        # 轮询间隔（秒）
+  poll_timeout: 1          # 客户端轮询超时（秒）：设小值=查一轮状态、收割已完成后立即退出；0=挂到 batch 全部完成

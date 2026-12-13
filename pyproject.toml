@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protein-evidence-reasoning"
+version = "0.1.0"
+description = "Generalizable Protein Understanding through Reasoning over Fine-Grained Evidence"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+
+[project.urls]
+Homepage = "https://github.com/TCY07/Protein-Evidence-Reasoning"
+Repository = "https://github.com/TCY07/Protein-Evidence-Reasoning"
+
+dependencies = [
+    "torch==2.10.0",
+    "torchvision==0.25.0",
+    "peft==0.14.0",
+    "numpy",
+    "tqdm",
+    "pandas",
+    "PyYAML",
+    "lxml",
+    "datasets",
+    "openai",
+    "safetensors",
+    "huggingface_hub",
+    "accelerate",
+    "evaluate",
+    "scikit-learn",
+    "tensorboard",
+]
+
+[project.optional-dependencies]
+main = [
+    "transformers==4.57.1",
+    "deepspeed",
+]
+
+# Stage3 GRPO：TRL 训练器 + vLLM rollout 采样
+rl = [
+    "trl==1.13.0",
+    "vllm==0.19.1",
+]
+
+# 表征学习基线 ProtST（fair-esm 提供 ESM-2-650M 的加载器）
+protst = [
+    "fair-esm",
+]
+
+# ProtT3 基线需要独立的虚拟环境：其依赖与主环境版本的 transformers 冲突
+prott3 = [
+    "transformers==4.51.0",
+    "tokenizers==0.21.2",
+    "pytorch-lightning",
+    "salesforce-lavis",
+    "timm",
+    "rouge_score",
+    "nltk",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["plm*"]
+
+[tool.setuptools.package-dir]
+"" = "src"

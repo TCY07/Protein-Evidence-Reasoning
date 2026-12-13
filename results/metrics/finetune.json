@@ -1,0 +1,770 @@
+[
+  {
+    "method": "ESM-2",
+    "division": "d1",
+    "task": "go_mf",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d1",
+    "task": "go_bp",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d1",
+    "task": "go_cc",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d1",
+    "task": "ec",
+    "mean": 0.5613,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d1",
+    "task": "sub",
+    "mean": 0.604,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d1",
+    "task": "catalytic",
+    "mean": 0.91,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d1",
+    "task": "go_mf",
+    "mean": 0.6445,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d1",
+    "task": "go_bp",
+    "mean": 0.672,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d1",
+    "task": "go_cc",
+    "mean": 0.751,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d1",
+    "task": "ec",
+    "mean": 0.7812,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d1",
+    "task": "sub",
+    "mean": 0.6089,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d1",
+    "task": "catalytic",
+    "mean": 0.928,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d1",
+    "task": "go_mf",
+    "mean": 0.5515,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d1",
+    "task": "go_bp",
+    "mean": 0.565,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d1",
+    "task": "go_cc",
+    "mean": 0.5935,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d1",
+    "task": "ec",
+    "mean": 0.0051,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d1",
+    "task": "sub",
+    "mean": 0.6541,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d1",
+    "task": "catalytic",
+    "mean": 0.7195,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d1",
+    "task": "go_mf",
+    "mean": 0.8365,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d1",
+    "task": "go_bp",
+    "mean": 0.7405,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d1",
+    "task": "go_cc",
+    "mean": 0.9165,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d1",
+    "task": "ec",
+    "mean": 0.6704,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d1",
+    "task": "sub",
+    "mean": 0.6,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d1",
+    "task": "catalytic",
+    "mean": 0.9305,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "time",
+    "task": "go_mf",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "time",
+    "task": "go_bp",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "time",
+    "task": "go_cc",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "time",
+    "task": "ec",
+    "mean": 0.6241,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "time",
+    "task": "sub",
+    "mean": 0.5554,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "time",
+    "task": "catalytic",
+    "mean": 0.7945,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "time",
+    "task": "go_mf",
+    "mean": 0.8025,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "time",
+    "task": "go_bp",
+    "mean": 0.6485,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "time",
+    "task": "go_cc",
+    "mean": 0.8025,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "time",
+    "task": "ec",
+    "mean": 0.7397,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "time",
+    "task": "sub",
+    "mean": 0.6205,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "time",
+    "task": "catalytic",
+    "mean": 0.8165,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "time",
+    "task": "go_mf",
+    "mean": 0.5465,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "time",
+    "task": "go_bp",
+    "mean": 0.5495,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "time",
+    "task": "go_cc",
+    "mean": 0.6205,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "time",
+    "task": "ec",
+    "mean": 0.0123,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "time",
+    "task": "sub",
+    "mean": 0.502,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "time",
+    "task": "catalytic",
+    "mean": 0.5125,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "time",
+    "task": "go_mf",
+    "mean": 0.871,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "time",
+    "task": "go_bp",
+    "mean": 0.8455,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "time",
+    "task": "go_cc",
+    "mean": 0.9425,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "time",
+    "task": "ec",
+    "mean": 0.7563,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "time",
+    "task": "sub",
+    "mean": 0.516,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "time",
+    "task": "catalytic",
+    "mean": 0.811,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d3",
+    "task": "go_mf",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d3",
+    "task": "go_bp",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d3",
+    "task": "go_cc",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d3",
+    "task": "ec",
+    "mean": 0.795,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d3",
+    "task": "sub",
+    "mean": 0.6133,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "d3",
+    "task": "catalytic",
+    "mean": 0.855,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d3",
+    "task": "go_mf",
+    "mean": 0.6275,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d3",
+    "task": "go_bp",
+    "mean": 0.5485,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d3",
+    "task": "go_cc",
+    "mean": 0.6345,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d3",
+    "task": "ec",
+    "mean": 0.9242,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d3",
+    "task": "sub",
+    "mean": 0.659,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "d3",
+    "task": "catalytic",
+    "mean": 0.9035,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d3",
+    "task": "go_mf",
+    "mean": 0.559,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d3",
+    "task": "go_bp",
+    "mean": 0.555,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d3",
+    "task": "go_cc",
+    "mean": 0.653,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d3",
+    "task": "ec",
+    "mean": 0.015,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d3",
+    "task": "sub",
+    "mean": 0.6996,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "d3",
+    "task": "catalytic",
+    "mean": 0.625,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d3",
+    "task": "go_mf",
+    "mean": 0.7225,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d3",
+    "task": "go_bp",
+    "mean": 0.7215,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d3",
+    "task": "go_cc",
+    "mean": 0.8635,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d3",
+    "task": "ec",
+    "mean": 0.8953,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d3",
+    "task": "sub",
+    "mean": 0.6038,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "d3",
+    "task": "catalytic",
+    "mean": 0.8955,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "inter",
+    "task": "go_mf",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "inter",
+    "task": "go_bp",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "inter",
+    "task": "go_cc",
+    "mean": null,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "inter",
+    "task": "ec",
+    "mean": 0.5412,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "inter",
+    "task": "sub",
+    "mean": 0.5543,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ESM-2",
+    "division": "inter",
+    "task": "catalytic",
+    "mean": 0.8725,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "inter",
+    "task": "go_mf",
+    "mean": 0.6175,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "inter",
+    "task": "go_bp",
+    "mean": 0.597,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "inter",
+    "task": "go_cc",
+    "mean": 0.646,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "ProtST",
+    "division": "inter",
+    "task": "ec",
+    "mean": 0.7261,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "inter",
+    "task": "sub",
+    "mean": 0.6074,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "ProtST",
+    "division": "inter",
+    "task": "catalytic",
+    "mean": 0.8945,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "inter",
+    "task": "go_mf",
+    "mean": 0.579,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "inter",
+    "task": "go_bp",
+    "mean": 0.576,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "inter",
+    "task": "go_cc",
+    "mean": 0.636,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "inter",
+    "task": "ec",
+    "mean": 0.0037,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "inter",
+    "task": "sub",
+    "mean": 0.6768,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "InstructProtein (zero-shot)",
+    "division": "inter",
+    "task": "catalytic",
+    "mean": 0.5965,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "inter",
+    "task": "go_mf",
+    "mean": 0.7515,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "inter",
+    "task": "go_bp",
+    "mean": 0.7645,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "inter",
+    "task": "go_cc",
+    "mean": 0.891,
+    "std": null,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "inter",
+    "task": "ec",
+    "mean": 0.64,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "inter",
+    "task": "sub",
+    "mean": 0.5731,
+    "std": null,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Ours (Full) + fine-tuning",
+    "division": "inter",
+    "task": "catalytic",
+    "mean": 0.907,
+    "std": null,
+    "metric": "f1_micro"
+  }
+]

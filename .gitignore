@@ -1,0 +1,32 @@
+# Editors & OS
+**/.idea/
+**/.vscode/
+.DS_Store
+
+# Python & packaging
+**/__pycache__/
+**/*.py[cod]
+**/build/
+**/*.egg-info/
+**/.cache/
+
+# Experiment tracking & logs
+**/wandb/
+/logs/
+*.log
+*.stdout
+
+# Local data, checkpoints, and temporary outputs (rebuilt by scripts)
+/data/raw/
+/data/intermediate/
+/data/aggregated/
+/data/train_data/
+/data/general_cot/
+/data/rl_data/
+/models/
+/tmp/
+/release_assets/
+
+# Local secrets & API configuration (never commit)
+/configs/distill_api.yaml
+.env

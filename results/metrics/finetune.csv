@@ -1,0 +1,97 @@
+method,division,task,mean,std,metric
+ESM-2,d1,go_mf,,,f1_micro
+ESM-2,d1,go_bp,,,f1_micro
+ESM-2,d1,go_cc,,,f1_micro
+ESM-2,d1,ec,0.5613,,f1_macro
+ESM-2,d1,sub,0.604,,f1_macro
+ESM-2,d1,catalytic,0.91,,f1_micro
+ProtST,d1,go_mf,0.6445,,f1_micro
+ProtST,d1,go_bp,0.672,,f1_micro
+ProtST,d1,go_cc,0.751,,f1_micro
+ProtST,d1,ec,0.7812,,f1_macro
+ProtST,d1,sub,0.6089,,f1_macro
+ProtST,d1,catalytic,0.928,,f1_micro
+InstructProtein (zero-shot),d1,go_mf,0.5515,,f1_micro
+InstructProtein (zero-shot),d1,go_bp,0.565,,f1_micro
+InstructProtein (zero-shot),d1,go_cc,0.5935,,f1_micro
+InstructProtein (zero-shot),d1,ec,0.0051,,f1_macro
+InstructProtein (zero-shot),d1,sub,0.6541,,f1_macro
+InstructProtein (zero-shot),d1,catalytic,0.7195,,f1_micro
+Ours (Full) + fine-tuning,d1,go_mf,0.8365,,f1_micro
+Ours (Full) + fine-tuning,d1,go_bp,0.7405,,f1_micro
+Ours (Full) + fine-tuning,d1,go_cc,0.9165,,f1_micro
+Ours (Full) + fine-tuning,d1,ec,0.6704,,f1_macro
+Ours (Full) + fine-tuning,d1,sub,0.6,,f1_macro
+Ours (Full) + fine-tuning,d1,catalytic,0.9305,,f1_micro
+ESM-2,time,go_mf,,,f1_micro
+ESM-2,time,go_bp,,,f1_micro
+ESM-2,time,go_cc,,,f1_micro
+ESM-2,time,ec,0.6241,,f1_macro
+ESM-2,time,sub,0.5554,,f1_macro
+ESM-2,time,catalytic,0.7945,,f1_micro
+ProtST,time,go_mf,0.8025,,f1_micro
+ProtST,time,go_bp,0.6485,,f1_micro
+ProtST,time,go_cc,0.8025,,f1_micro
+ProtST,time,ec,0.7397,,f1_macro
+ProtST,time,sub,0.6205,,f1_macro
+ProtST,time,catalytic,0.8165,,f1_micro
+InstructProtein (zero-shot),time,go_mf,0.5465,,f1_micro
+InstructProtein (zero-shot),time,go_bp,0.5495,,f1_micro
+InstructProtein (zero-shot),time,go_cc,0.6205,,f1_micro
+InstructProtein (zero-shot),time,ec,0.0123,,f1_macro
+InstructProtein (zero-shot),time,sub,0.502,,f1_macro
+InstructProtein (zero-shot),time,catalytic,0.5125,,f1_micro
+Ours (Full) + fine-tuning,time,go_mf,0.871,,f1_micro
+Ours (Full) + fine-tuning,time,go_bp,0.8455,,f1_micro
+Ours (Full) + fine-tuning,time,go_cc,0.9425,,f1_micro
+Ours (Full) + fine-tuning,time,ec,0.7563,,f1_macro
+Ours (Full) + fine-tuning,time,sub,0.516,,f1_macro
+Ours (Full) + fine-tuning,time,catalytic,0.811,,f1_micro
+ESM-2,d3,go_mf,,,f1_micro
+ESM-2,d3,go_bp,,,f1_micro
+ESM-2,d3,go_cc,,,f1_micro
+ESM-2,d3,ec,0.795,,f1_macro
+ESM-2,d3,sub,0.6133,,f1_macro
+ESM-2,d3,catalytic,0.855,,f1_micro
+ProtST,d3,go_mf,0.6275,,f1_micro
+ProtST,d3,go_bp,0.5485,,f1_micro
+ProtST,d3,go_cc,0.6345,,f1_micro
+ProtST,d3,ec,0.9242,,f1_macro
+ProtST,d3,sub,0.659,,f1_macro
+ProtST,d3,catalytic,0.9035,,f1_micro
+InstructProtein (zero-shot),d3,go_mf,0.559,,f1_micro
+InstructProtein (zero-shot),d3,go_bp,0.555,,f1_micro
+InstructProtein (zero-shot),d3,go_cc,0.653,,f1_micro
+InstructProtein (zero-shot),d3,ec,0.015,,f1_macro
+InstructProtein (zero-shot),d3,sub,0.6996,,f1_macro
+InstructProtein (zero-shot),d3,catalytic,0.625,,f1_micro
+Ours (Full) + fine-tuning,d3,go_mf,0.7225,,f1_micro
+Ours (Full) + fine-tuning,d3,go_bp,0.7215,,f1_micro
+Ours (Full) + fine-tuning,d3,go_cc,0.8635,,f1_micro
+Ours (Full) + fine-tuning,d3,ec,0.8953,,f1_macro
+Ours (Full) + fine-tuning,d3,sub,0.6038,,f1_macro
+Ours (Full) + fine-tuning,d3,catalytic,0.8955,,f1_micro
+ESM-2,inter,go_mf,,,f1_micro
+ESM-2,inter,go_bp,,,f1_micro
+ESM-2,inter,go_cc,,,f1_micro
+ESM-2,inter,ec,0.5412,,f1_macro
+ESM-2,inter,sub,0.5543,,f1_macro
+ESM-2,inter,catalytic,0.8725,,f1_micro
+ProtST,inter,go_mf,0.6175,,f1_micro
+ProtST,inter,go_bp,0.597,,f1_micro
+ProtST,inter,go_cc,0.646,,f1_micro
+ProtST,inter,ec,0.7261,,f1_macro
+ProtST,inter,sub,0.6074,,f1_macro
+ProtST,inter,catalytic,0.8945,,f1_micro
+InstructProtein (zero-shot),inter,go_mf,0.579,,f1_micro
+InstructProtein (zero-shot),inter,go_bp,0.576,,f1_micro
+InstructProtein (zero-shot),inter,go_cc,0.636,,f1_micro
+InstructProtein (zero-shot),inter,ec,0.0037,,f1_macro
+InstructProtein (zero-shot),inter,sub,0.6768,,f1_macro
+InstructProtein (zero-shot),inter,catalytic,0.5965,,f1_micro
+Ours (Full) + fine-tuning,inter,go_mf,0.7515,,f1_micro
+Ours (Full) + fine-tuning,inter,go_bp,0.7645,,f1_micro
+Ours (Full) + fine-tuning,inter,go_cc,0.891,,f1_micro
+Ours (Full) + fine-tuning,inter,ec,0.64,,f1_macro
+Ours (Full) + fine-tuning,inter,sub,0.5731,,f1_macro
+Ours (Full) + fine-tuning,inter,catalytic,0.907,,f1_micro

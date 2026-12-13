@@ -1,0 +1,98 @@
+[
+  {
+    "method": "Stage 1",
+    "division": "d1",
+    "task": "go_mf",
+    "mean": 0.5129,
+    "std": 0.0095,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Stage 1",
+    "division": "d1",
+    "task": "ec",
+    "mean": 0.0814,
+    "std": 0.0064,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Stage 1",
+    "division": "d1",
+    "task": "sub",
+    "mean": 0.1136,
+    "std": 0.013,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Stage 1",
+    "division": "d1",
+    "task": "catalytic",
+    "mean": 0.4148,
+    "std": 0.0601,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Stage 2",
+    "division": "d1",
+    "task": "go_mf",
+    "mean": 0.6892,
+    "std": 0.0265,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Stage 2",
+    "division": "d1",
+    "task": "ec",
+    "mean": 0.175,
+    "std": 0.0325,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Stage 2",
+    "division": "d1",
+    "task": "sub",
+    "mean": 0.3044,
+    "std": 0.023,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Stage 2",
+    "division": "d1",
+    "task": "catalytic",
+    "mean": 0.7513,
+    "std": 0.0139,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Full",
+    "division": "d1",
+    "task": "go_mf",
+    "mean": 0.7233,
+    "std": 0.0271,
+    "metric": "f1_micro"
+  },
+  {
+    "method": "Full",
+    "division": "d1",
+    "task": "ec",
+    "mean": 0.2046,
+    "std": 0.0226,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Full",
+    "division": "d1",
+    "task": "sub",
+    "mean": 0.3033,
+    "std": 0.0314,
+    "metric": "f1_macro"
+  },
+  {
+    "method": "Full",
+    "division": "d1",
+    "task": "catalytic",
+    "mean": 0.7909,
+    "std": 0.0142,
+    "metric": "f1_micro"
+  }
+]

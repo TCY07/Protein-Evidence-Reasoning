@@ -1,0 +1,169 @@
+method,division,task,mean,std,metric
+ProtT3 (PDB-QA),d1,go_mf,0.515,0.003,f1_micro
+ProtT3 (PDB-QA),d1,go_bp,0.501,0.001,f1_micro
+ProtT3 (PDB-QA),d1,go_cc,0.511,0.001,f1_micro
+ProtT3 (PDB-QA),d1,ec,0.263,0.038,f1_macro
+ProtT3 (PDB-QA),d1,sub,0.16,0.009,f1_macro
+ProtT3 (PDB-QA),d1,catalytic,0.307,0.01,f1_micro
+ProtT3 (Swiss-Prot),d1,go_mf,0.497,0.012,f1_micro
+ProtT3 (Swiss-Prot),d1,go_bp,0.499,0.018,f1_micro
+ProtT3 (Swiss-Prot),d1,go_cc,0.512,0.046,f1_micro
+ProtT3 (Swiss-Prot),d1,ec,0.079,0.025,f1_macro
+ProtT3 (Swiss-Prot),d1,sub,0.403,0.075,f1_macro
+ProtT3 (Swiss-Prot),d1,catalytic,0.649,0.082,f1_micro
+ProtT3 (OntoProtein),d1,go_mf,0.526,0.025,f1_micro
+ProtT3 (OntoProtein),d1,go_bp,0.515,0.013,f1_micro
+ProtT3 (OntoProtein),d1,go_cc,0.484,0.027,f1_micro
+ProtT3 (OntoProtein),d1,ec,0.224,0.021,f1_macro
+ProtT3 (OntoProtein),d1,sub,0.582,0.076,f1_macro
+ProtT3 (OntoProtein),d1,catalytic,0.399,0.064,f1_micro
+InstructProtein,d1,go_mf,0.507,0.025,f1_micro
+InstructProtein,d1,go_bp,0.509,0.031,f1_micro
+InstructProtein,d1,go_cc,0.512,0.046,f1_micro
+InstructProtein,d1,ec,0.005,0.0,f1_macro
+InstructProtein,d1,sub,0.178,0.266,f1_macro
+InstructProtein,d1,catalytic,0.715,0.006,f1_micro
+GPT-5-mini,d1,go_mf,0.5729,0.0128,f1_micro
+GPT-5-mini,d1,go_bp,0.5359,0.0056,f1_micro
+GPT-5-mini,d1,go_cc,0.6624,0.0049,f1_micro
+GPT-5-mini,d1,ec,0.2209,0.0109,f1_macro
+GPT-5-mini,d1,sub,0.3138,0.0065,f1_macro
+GPT-5-mini,d1,catalytic,0.788,0.0162,f1_micro
+GPT-6-luna,d1,go_mf,0.6402,0.0144,f1_micro
+GPT-6-luna,d1,go_bp,0.5791,0.0161,f1_micro
+GPT-6-luna,d1,go_cc,0.746,0.0187,f1_micro
+GPT-6-luna,d1,ec,0.1556,0.0091,f1_macro
+GPT-6-luna,d1,sub,0.3536,0.0102,f1_macro
+GPT-6-luna,d1,catalytic,0.7838,0.0128,f1_micro
+Ours (Full),d1,go_mf,0.723,0.027,f1_micro
+Ours (Full),d1,go_bp,0.611,0.015,f1_micro
+Ours (Full),d1,go_cc,0.731,0.011,f1_micro
+Ours (Full),d1,ec,0.205,0.023,f1_macro
+Ours (Full),d1,sub,0.303,0.031,f1_macro
+Ours (Full),d1,catalytic,0.791,0.014,f1_micro
+ProtT3 (PDB-QA),time,go_mf,0.503,0.002,f1_micro
+ProtT3 (PDB-QA),time,go_bp,0.506,0.001,f1_micro
+ProtT3 (PDB-QA),time,go_cc,0.511,0.003,f1_micro
+ProtT3 (PDB-QA),time,ec,0.252,0.018,f1_macro
+ProtT3 (PDB-QA),time,sub,0.143,0.033,f1_macro
+ProtT3 (PDB-QA),time,catalytic,0.502,0.005,f1_micro
+ProtT3 (Swiss-Prot),time,go_mf,0.496,0.012,f1_micro
+ProtT3 (Swiss-Prot),time,go_bp,0.49,0.005,f1_micro
+ProtT3 (Swiss-Prot),time,go_cc,0.517,0.024,f1_micro
+ProtT3 (Swiss-Prot),time,ec,0.119,0.017,f1_macro
+ProtT3 (Swiss-Prot),time,sub,0.311,0.052,f1_macro
+ProtT3 (Swiss-Prot),time,catalytic,0.518,0.036,f1_micro
+ProtT3 (OntoProtein),time,go_mf,0.502,0.021,f1_micro
+ProtT3 (OntoProtein),time,go_bp,0.509,0.011,f1_micro
+ProtT3 (OntoProtein),time,go_cc,0.494,0.016,f1_micro
+ProtT3 (OntoProtein),time,ec,0.124,0.02,f1_macro
+ProtT3 (OntoProtein),time,sub,0.373,0.04,f1_macro
+ProtT3 (OntoProtein),time,catalytic,0.469,0.025,f1_micro
+InstructProtein,time,go_mf,0.511,0.02,f1_micro
+InstructProtein,time,go_bp,0.507,0.024,f1_micro
+InstructProtein,time,go_cc,0.521,0.056,f1_micro
+InstructProtein,time,ec,0.012,0.0,f1_macro
+InstructProtein,time,sub,0.156,0.194,f1_macro
+InstructProtein,time,catalytic,0.518,0.01,f1_micro
+GPT-5-mini,time,go_mf,0.6074,0.0063,f1_micro
+GPT-5-mini,time,go_bp,0.5594,0.0098,f1_micro
+GPT-5-mini,time,go_cc,0.779,0.0045,f1_micro
+GPT-5-mini,time,ec,0.1589,0.0169,f1_macro
+GPT-5-mini,time,sub,0.3505,0.0141,f1_macro
+GPT-5-mini,time,catalytic,0.691,0.0135,f1_micro
+GPT-6-luna,time,go_mf,0.6515,0.0104,f1_micro
+GPT-6-luna,time,go_bp,0.5916,0.0154,f1_micro
+GPT-6-luna,time,go_cc,0.7694,0.0241,f1_micro
+GPT-6-luna,time,ec,0.2266,0.0088,f1_macro
+GPT-6-luna,time,sub,0.358,0.0165,f1_macro
+GPT-6-luna,time,catalytic,0.7017,0.0201,f1_micro
+Ours (Full),time,go_mf,0.737,0.015,f1_micro
+Ours (Full),time,go_bp,0.611,0.004,f1_micro
+Ours (Full),time,go_cc,0.751,0.031,f1_micro
+Ours (Full),time,ec,0.236,0.025,f1_macro
+Ours (Full),time,sub,0.281,0.011,f1_macro
+Ours (Full),time,catalytic,0.732,0.007,f1_micro
+ProtT3 (PDB-QA),d3,go_mf,0.515,0.003,f1_micro
+ProtT3 (PDB-QA),d3,go_bp,0.515,0.003,f1_micro
+ProtT3 (PDB-QA),d3,go_cc,0.517,0.003,f1_micro
+ProtT3 (PDB-QA),d3,ec,0.216,0.017,f1_macro
+ProtT3 (PDB-QA),d3,sub,0.1676,0.0082,f1_macro
+ProtT3 (PDB-QA),d3,catalytic,0.381,0.012,f1_micro
+ProtT3 (Swiss-Prot),d3,go_mf,0.497,0.017,f1_micro
+ProtT3 (Swiss-Prot),d3,go_bp,0.5,0.019,f1_micro
+ProtT3 (Swiss-Prot),d3,go_cc,0.536,0.034,f1_micro
+ProtT3 (Swiss-Prot),d3,ec,0.107,0.033,f1_macro
+ProtT3 (Swiss-Prot),d3,sub,0.4045,0.085,f1_macro
+ProtT3 (Swiss-Prot),d3,catalytic,0.575,0.081,f1_micro
+ProtT3 (OntoProtein),d3,go_mf,0.512,0.009,f1_micro
+ProtT3 (OntoProtein),d3,go_bp,0.5,0.009,f1_micro
+ProtT3 (OntoProtein),d3,go_cc,0.501,0.009,f1_micro
+ProtT3 (OntoProtein),d3,ec,0.216,0.03,f1_macro
+ProtT3 (OntoProtein),d3,sub,0.6476,0.0714,f1_macro
+ProtT3 (OntoProtein),d3,catalytic,0.422,0.045,f1_micro
+InstructProtein,d3,go_mf,0.504,0.031,f1_micro
+InstructProtein,d3,go_bp,0.499,0.031,f1_micro
+InstructProtein,d3,go_cc,0.523,0.073,f1_micro
+InstructProtein,d3,ec,0.015,0.0,f1_macro
+InstructProtein,d3,sub,0.2235,0.2665,f1_macro
+InstructProtein,d3,catalytic,0.62,0.011,f1_micro
+GPT-5-mini,d3,go_mf,0.5709,0.0106,f1_micro
+GPT-5-mini,d3,go_bp,0.5453,0.0097,f1_micro
+GPT-5-mini,d3,go_cc,0.6986,0.0106,f1_micro
+GPT-5-mini,d3,ec,0.2551,0.0099,f1_macro
+GPT-5-mini,d3,sub,0.4187,0.013,f1_macro
+GPT-5-mini,d3,catalytic,0.7399,0.0086,f1_micro
+GPT-6-luna,d3,go_mf,0.6424,0.0088,f1_micro
+GPT-6-luna,d3,go_bp,0.5811,0.0136,f1_micro
+GPT-6-luna,d3,go_cc,0.7086,0.0199,f1_micro
+GPT-6-luna,d3,ec,0.2788,0.0129,f1_macro
+GPT-6-luna,d3,sub,0.4565,0.013,f1_macro
+GPT-6-luna,d3,catalytic,0.7634,0.0101,f1_micro
+Ours (Full),d3,go_mf,0.635,0.012,f1_micro
+Ours (Full),d3,go_bp,0.571,0.003,f1_micro
+Ours (Full),d3,go_cc,0.686,0.021,f1_micro
+Ours (Full),d3,ec,0.25,0.017,f1_macro
+Ours (Full),d3,sub,0.3729,0.0214,f1_macro
+Ours (Full),d3,catalytic,0.75,0.013,f1_micro
+ProtT3 (PDB-QA),inter,go_mf,0.51,0.003,f1_micro
+ProtT3 (PDB-QA),inter,go_bp,0.503,0.001,f1_micro
+ProtT3 (PDB-QA),inter,go_cc,0.521,0.002,f1_micro
+ProtT3 (PDB-QA),inter,ec,0.221,0.021,f1_macro
+ProtT3 (PDB-QA),inter,sub,0.207,0.009,f1_macro
+ProtT3 (PDB-QA),inter,catalytic,0.424,0.011,f1_micro
+ProtT3 (Swiss-Prot),inter,go_mf,0.496,0.013,f1_micro
+ProtT3 (Swiss-Prot),inter,go_bp,0.51,0.024,f1_micro
+ProtT3 (Swiss-Prot),inter,go_cc,0.512,0.039,f1_micro
+ProtT3 (Swiss-Prot),inter,ec,0.091,0.017,f1_macro
+ProtT3 (Swiss-Prot),inter,sub,0.3735,0.0734,f1_macro
+ProtT3 (Swiss-Prot),inter,catalytic,0.55,0.08,f1_micro
+ProtT3 (OntoProtein),inter,go_mf,0.516,0.008,f1_micro
+ProtT3 (OntoProtein),inter,go_bp,0.505,0.011,f1_micro
+ProtT3 (OntoProtein),inter,go_cc,0.493,0.023,f1_micro
+ProtT3 (OntoProtein),inter,ec,0.252,0.036,f1_macro
+ProtT3 (OntoProtein),inter,sub,0.5847,0.0576,f1_macro
+ProtT3 (OntoProtein),inter,catalytic,0.431,0.053,f1_micro
+InstructProtein,inter,go_mf,0.511,0.038,f1_micro
+InstructProtein,inter,go_bp,0.511,0.036,f1_micro
+InstructProtein,inter,go_cc,0.515,0.068,f1_micro
+InstructProtein,inter,ec,0.004,0.0,f1_macro
+InstructProtein,inter,sub,0.1998,0.267,f1_macro
+InstructProtein,inter,catalytic,0.591,0.004,f1_micro
+GPT-5-mini,inter,go_mf,0.593,0.006,f1_micro
+GPT-5-mini,inter,go_bp,0.5507,0.0085,f1_micro
+GPT-5-mini,inter,go_cc,0.6873,0.0086,f1_micro
+GPT-5-mini,inter,ec,0.2428,0.0113,f1_macro
+GPT-5-mini,inter,sub,0.4209,0.0383,f1_macro
+GPT-5-mini,inter,catalytic,0.7615,0.0203,f1_micro
+GPT-6-luna,inter,go_mf,0.6441,0.0158,f1_micro
+GPT-6-luna,inter,go_bp,0.6186,0.0245,f1_micro
+GPT-6-luna,inter,go_cc,0.744,0.0191,f1_micro
+GPT-6-luna,inter,ec,0.2188,0.0071,f1_macro
+GPT-6-luna,inter,sub,0.4716,0.0316,f1_macro
+GPT-6-luna,inter,catalytic,0.7815,0.0142,f1_micro
+Ours (Full),inter,go_mf,0.667,0.009,f1_micro
+Ours (Full),inter,go_bp,0.6,0.006,f1_micro
+Ours (Full),inter,go_cc,0.681,0.019,f1_micro
+Ours (Full),inter,ec,0.227,0.013,f1_macro
+Ours (Full),inter,sub,0.3678,0.0103,f1_macro
+Ours (Full),inter,catalytic,0.799,0.005,f1_micro

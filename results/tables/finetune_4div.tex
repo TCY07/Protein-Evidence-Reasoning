@@ -1,0 +1,34 @@
+\begin{table*}[ht]
+\caption{Fine-tuned performance on the four test sets across six tasks (F1 $\times$ 100). ESM-2 and ProtST attach task-specific heads, and our model uses a separate LoRA adapter per task; all supervised methods share the training pool and evaluation samples. InstructProtein is shown zero-shot under its official prompt for reference.}\label{fine-tune}
+\tabcolsep=0pt%%
+\small
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lcccccc@{\extracolsep{\fill}}}
+\toprule
+Method & GO-MF & GO-BP & GO-CC & EC & Subcell. loc. & Catalytic \\
+\midrule
+\multicolumn{7}{l}{\textit{Sequence-separated test set}} \\
+ESM-2 & --- & --- & --- & 56.13 & 60.40 & 91.00 \\
+ProtST & 64.45 & 67.20 & 75.10 & 78.12 & 60.89 & 92.80 \\
+InstructProtein (zero-shot) & 55.15 & 56.50 & 59.35 & 0.51 & 65.41 & 71.95 \\
+Ours (Full) + fine-tuning & 83.65 & 74.05 & 91.65 & 67.04 & 60.00 & 93.05 \\
+\midrule
+\multicolumn{7}{l}{\textit{Time-separated test set}} \\
+ESM-2 & --- & --- & --- & 62.41 & 55.54 & 79.45 \\
+ProtST & 80.25 & 64.85 & 80.25 & 73.97 & 62.05 & 81.65 \\
+InstructProtein (zero-shot) & 54.65 & 54.95 & 62.05 & 1.23 & 50.20 & 51.25 \\
+Ours (Full) + fine-tuning & 87.10 & 84.55 & 94.25 & 75.63 & 51.60 & 81.10 \\
+\midrule
+\multicolumn{7}{l}{\textit{Species-separated test set}} \\
+ESM-2 & --- & --- & --- & 79.50 & 61.33 & 85.50 \\
+ProtST & 62.75 & 54.85 & 63.45 & 92.42 & 65.90 & 90.35 \\
+InstructProtein (zero-shot) & 55.90 & 55.50 & 65.30 & 1.50 & 69.96 & 62.50 \\
+Ours (Full) + fine-tuning & 72.25 & 72.15 & 86.35 & 89.53 & 60.38 & 89.55 \\
+\midrule
+\multicolumn{7}{l}{\textit{Intersection of the three separations}} \\
+ESM-2 & --- & --- & --- & 54.12 & 55.43 & 87.25 \\
+ProtST & 61.75 & 59.70 & 64.60 & 72.61 & 60.74 & 89.45 \\
+InstructProtein (zero-shot) & 57.90 & 57.60 & 63.60 & 0.37 & 67.68 & 59.65 \\
+Ours (Full) + fine-tuning & 75.15 & 76.45 & 89.10 & 64.00 & 57.31 & 90.70 \\
+\botrule
+\end{tabular*}
+\end{table*}

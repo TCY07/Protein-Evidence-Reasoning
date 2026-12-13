@@ -1,0 +1,41 @@
+[
+  {
+    "protein_id": "Q06GV7",
+    "question_id": "enzyme",
+    "message": [
+      {
+        "role": "user",
+        "content": "<sequence> Is the protein an enzyme? If so, what is its function?"
+      }
+    ],
+    "protein_sequences": [
+      "MKKHRKKRSSSTQVQALAQHICMSAHKARRVIDQIRGRSYEKTLMLLELMPYRASYPILKLVYSAAANASHNKGFNKADLVISQAEVNGGTIIKKLKPRARGHSYPIKRPTCHINIVLKDQSKTKTQQDFVLENKGVFKDTIIERYPEKEREREREINFFKRLLRFPNWNRDK"
+    ]
+  },
+  {
+    "protein_id": "O83452",
+    "question_id": "enzyme",
+    "message": [
+      {
+        "role": "user",
+        "content": "<sequence> Is the protein an enzyme? If so, what is its function?"
+      }
+    ],
+    "protein_sequences": [
+      "MRAVDFLRRATVCWYMRIYLASNNAHKHAEFSSLFPMHTILLPKDEGIDFFSPEDGSTFFANARQKADALYDVVHAPVLADDSGLCVDALDGDPGVHSARFGAQHGVHTDTARMQLLLERMHGRQDRACSFVCVAVLKLGSVPLCVGRGVCRGVLTTEMSGVEGFGYDPIFLLPHLGRTFAQLSIEEKNRVSHRALAALRLAQVLAMMQLPRALRYELKLLRGARRMTRGGVLRPGAPCAQRKGQTAQTARRHKFYARARRCARRIHRA"
+    ]
+  },
+  {
+    "protein_id": "G5EGN8",
+    "question_id": "analyze",
+    "message": [
+      {
+        "role": "user",
+        "content": "<sequence> Analyze this protein. What information can you infer from its sequence?"
+      }
+    ],
+    "protein_sequences": [
+      "MERGSPGSSKSVSTFTPDSMSTYVSNCVVCGRLTSLFNYGAHSCSACGSFLRRTLASSKFLDDCKYSGNCFENFKRAIHFECKFCRLHKCVQKGMLDLSRYTHLERLICELSEFDSKRETLFLTMTVSNGFKAEELMWQSSVSLVKKPPHLVFNSHDWGFMNQVTIIDFLKKLEFSKFLSSQDLRSFLKCTHFTQVILKSAVISYNANQNYMSFPNKIDIFPETVTEGTSISVNLQNRIRCRLVNRLIELKVTHEEMLLLCAIAFSNPAIPELSENGRTLLNSYQNVYRSALFQYCSTAYQRNGPSRFNDLLFLLHVVTKTHDDIKKYFTLFQFFQPTEQPSQVHQDVIEFIN"
+    ]
+  }
+]

@@ -1,0 +1,13 @@
+method,division,task,mean,std,metric
+Stage 1,d1,go_mf,0.5129,0.0095,f1_micro
+Stage 1,d1,ec,0.0814,0.0064,f1_macro
+Stage 1,d1,sub,0.1136,0.013,f1_macro
+Stage 1,d1,catalytic,0.4148,0.0601,f1_micro
+Stage 2,d1,go_mf,0.6892,0.0265,f1_micro
+Stage 2,d1,ec,0.175,0.0325,f1_macro
+Stage 2,d1,sub,0.3044,0.023,f1_macro
+Stage 2,d1,catalytic,0.7513,0.0139,f1_micro
+Full,d1,go_mf,0.7233,0.0271,f1_micro
+Full,d1,ec,0.2046,0.0226,f1_macro
+Full,d1,sub,0.3033,0.0314,f1_macro
+Full,d1,catalytic,0.7909,0.0142,f1_micro

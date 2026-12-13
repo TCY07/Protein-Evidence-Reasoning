@@ -1,0 +1,26 @@
+# Core dependencies for Protein-Evidence-Reasoning (Python >= 3.10, CUDA-enabled PyTorch)
+torch==2.10.0
+torchvision==0.25.0
+transformers==4.57.1
+peft==0.14.0
+accelerate
+deepspeed
+safetensors
+huggingface_hub
+datasets
+evaluate
+scikit-learn
+numpy
+pandas
+tqdm
+PyYAML
+lxml
+openai
+tensorboard
+
+# Optional: Stage 3 GRPO/DAPO reinforcement learning
+# trl==1.13.0
+# vllm==0.19.1
+
+# Optional: ProtST baseline
+# fair-esm

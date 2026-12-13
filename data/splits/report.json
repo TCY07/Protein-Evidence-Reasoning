@@ -1,0 +1,63 @@
+{
+  "leak_checks": {
+    "train_core ∩ d1_test": 0,
+    "train_core ∩ d3_test": 0,
+    "train_core ⊆ known_t0": true,
+    "train_core ∩ time_test": 0,
+    "d1_test ∩ d3_test": 7303,
+    "d2_test ∩ train_core (允许，PK/LK 场景)": 69331
+  },
+  "counts": {
+    "pool": 299356,
+    "train_core": 100000,
+    "d1_test": 29964,
+    "d2_test": 209948,
+    "d3_test": 72934,
+    "known_t0": 293597,
+    "present_t0": 296069,
+    "time_test": 3287
+  },
+  "evidence": {
+    "go_annotations_in_train_target": 475011,
+    "IEA": 358708,
+    "non_IEA": 116303,
+    "IEA_ratio": 0.7552,
+    "evidence_breakdown": {
+      "IEA": 358708,
+      "IBA": 38952,
+      "IDA": 27689,
+      "IMP": 18864,
+      "ISS": 8652,
+      "HDA": 8405,
+      "IGI": 2436,
+      "IPI": 1983,
+      "IEP": 1975,
+      "ISO": 1863,
+      "NAS": 1692,
+      "TAS": 1630,
+      "IC": 713,
+      "ISM": 647,
+      "EXP": 433,
+      "HEP": 141,
+      "HMP": 80,
+      "ISA": 78,
+      "IGC": 61,
+      "HGI": 9
+    },
+    "aspect_breakdown": {
+      "C": 119620,
+      "F": 195329,
+      "P": 160062
+    }
+  },
+  "entries": {
+    "distinct_entries_in_pool": 37786,
+    "top_k_kept": 5000
+  },
+  "d2": {
+    "proteins_with_new": 209948,
+    "new_go_terms": 323697,
+    "new_ec": 7989,
+    "new_text_fields": 135621
+  }
+}

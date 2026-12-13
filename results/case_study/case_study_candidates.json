@@ -1,0 +1,2004 @@
+[
+  {
+    "protein_id": "O83452",
+    "length": 269,
+    "entries": [
+      {
+        "id": "IPR002637",
+        "name": "RdgB/HAM1",
+        "type": "Family",
+        "locations": [
+          [
+            18,
+            203
+          ],
+          [
+            17,
+            206
+          ],
+          [
+            18,
+            203
+          ]
+        ]
+      },
+      {
+        "id": "IPR020922",
+        "name": "dITP/XTP pyrophosphatase",
+        "type": "Family",
+        "locations": [
+          [
+            16,
+            207
+          ]
+        ]
+      },
+      {
+        "id": "IPR029001",
+        "name": "Inosine triphosphate pyrophosphatase-like",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            16,
+            208
+          ],
+          [
+            7,
+            205
+          ]
+        ]
+      }
+    ],
+    "label": "Pyrophosphatase that catalyzes the hydrolysis of nucleoside triphosphates to their monophosphate derivatives, with a high preference for the non-canonical purine nucleotides XTP (xanthosine triphosphate), dITP (deoxyinosine triphosphate) and ITP. Seems to function as a house-cleaning enzyme that removes non-canonical purine nucleotides from the nucleotide pool, thus preventing their incorporation into DNA/RNA and avoiding chromosomal lesions.",
+    "existing_audit": {
+      "located": 3,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "G5EGN8",
+    "length": 353,
+    "entries": [
+      {
+        "id": "IPR000536",
+        "name": "Nuclear hormone receptor, ligand-binding domain",
+        "type": "Domain",
+        "locations": [
+          [
+            156,
+            335
+          ],
+          [
+            119,
+            351
+          ],
+          [
+            157,
+            322
+          ]
+        ]
+      },
+      {
+        "id": "IPR001628",
+        "name": "Zinc finger, nuclear hormone receptor-type",
+        "type": "Domain",
+        "locations": [
+          [
+            26,
+            95
+          ],
+          [
+            27,
+            43
+          ],
+          [
+            43,
+            58
+          ],
+          [
+            79,
+            87
+          ],
+          [
+            87,
+            95
+          ],
+          [
+            24,
+            102
+          ],
+          [
+            24,
+            98
+          ]
+        ]
+      },
+      {
+        "id": "IPR013088",
+        "name": "Zinc finger, NHR/GATA-type",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            19,
+            106
+          ]
+        ]
+      },
+      {
+        "id": "IPR035500",
+        "name": "Nuclear hormone receptor-like domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            161,
+            353
+          ],
+          [
+            111,
+            349
+          ]
+        ]
+      }
+    ],
+    "label": "Ligand-activated transcription factor (By similarity). Involved in lifespan extension in a manner dependent upon mitochondrial function.",
+    "existing_audit": {
+      "located": 3,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "Q057R6",
+    "length": 126,
+    "entries": [
+      {
+        "id": "IPR002582",
+        "name": "Holo-[acyl carrier protein] synthase",
+        "type": "Family",
+        "locations": [
+          [
+            4,
+            126
+          ],
+          [
+            2,
+            125
+          ]
+        ]
+      },
+      {
+        "id": "IPR004568",
+        "name": "Phosphopantetheine-protein transferase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            3,
+            125
+          ]
+        ]
+      },
+      {
+        "id": "IPR008278",
+        "name": "4'-phosphopantetheinyl transferase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            5,
+            122
+          ]
+        ]
+      },
+      {
+        "id": "IPR037143",
+        "name": "4'-phosphopantetheinyl transferase domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            1,
+            126
+          ],
+          [
+            3,
+            125
+          ]
+        ]
+      }
+    ],
+    "label": "Transfers the 4'-phosphopantetheine moiety from coenzyme A to a Ser of acyl-carrier-protein.",
+    "existing_audit": {
+      "located": 3,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "A6UUK5",
+    "length": 269,
+    "entries": [
+      {
+        "id": "IPR002877",
+        "name": "Ribosomal RNA methyltransferase, FtsJ domain",
+        "type": "Domain",
+        "locations": [
+          [
+            26,
+            203
+          ]
+        ]
+      },
+      {
+        "id": "IPR015507",
+        "name": "Ribosomal RNA large subunit methyltransferase E",
+        "type": "Family",
+        "locations": [
+          [
+            10,
+            204
+          ],
+          [
+            8,
+            206
+          ]
+        ]
+      },
+      {
+        "id": "IPR029063",
+        "name": "S-adenosyl-L-methionine-dependent methyltransferase superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            23,
+            212
+          ],
+          [
+            25,
+            204
+          ]
+        ]
+      }
+    ],
+    "label": "Specifically methylates the uridine in position 2552 of 23S rRNA at the 2'-O position of the ribose in the fully assembled 50S ribosomal subunit.",
+    "existing_audit": {
+      "located": 2,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q8L3W1",
+    "length": 341,
+    "entries": [
+      {
+        "id": "IPR003340",
+        "name": "B3 DNA binding domain",
+        "type": "Domain",
+        "locations": [
+          [
+            5,
+            96
+          ],
+          [
+            244,
+            337
+          ],
+          [
+            5,
+            98
+          ],
+          [
+            244,
+            338
+          ],
+          [
+            5,
+            98
+          ],
+          [
+            244,
+            338
+          ],
+          [
+            5,
+            96
+          ],
+          [
+            242,
+            336
+          ]
+        ]
+      },
+      {
+        "id": "IPR015300",
+        "name": "DNA-binding pseudobarrel domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            2,
+            99
+          ],
+          [
+            221,
+            341
+          ],
+          [
+            3,
+            97
+          ],
+          [
+            237,
+            338
+          ]
+        ]
+      },
+      {
+        "id": "IPR050655",
+        "name": "Plant B3 domain-containing",
+        "type": "Family",
+        "locations": [
+          [
+            4,
+            324
+          ]
+        ]
+      }
+    ],
+    "label": "Essential protein. Involved in the regulation of vernalization. Acts as a transcriptional repressor of FLC, a major target of the vernalization pathway. Binds DNA in vitro in a non-sequence- specific manner.",
+    "existing_audit": {
+      "located": 2,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q9LP65",
+    "length": 200,
+    "entries": [
+      {
+        "id": "IPR000008",
+        "name": "C2 domain",
+        "type": "Domain",
+        "locations": [
+          [
+            42,
+            129
+          ],
+          [
+            58,
+            70
+          ],
+          [
+            82,
+            95
+          ],
+          [
+            103,
+            111
+          ],
+          [
+            22,
+            142
+          ],
+          [
+            43,
+            138
+          ]
+        ]
+      },
+      {
+        "id": "IPR035892",
+        "name": "C2 domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            38,
+            198
+          ],
+          [
+            34,
+            136
+          ]
+        ]
+      },
+      {
+        "id": "IPR044562",
+        "name": "Protein C2-DOMAIN ABA-RELATED",
+        "type": "Family",
+        "locations": [
+          [
+            40,
+            197
+          ]
+        ]
+      }
+    ],
+    "label": "Stimulates the GTPase/ATPase activities of Obg-like ATPases (By similarity). Mediates the transient calcium-dependent interaction of PYR/PYL/RCAR abscisic acid (ABA) receptors with the plasma membrane and thus regulates ABA sensitivity.",
+    "existing_audit": {
+      "located": 2,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q0D1U6",
+    "length": 195,
+    "entries": [
+      {
+        "id": "IPR010329",
+        "name": "3-hydroxyanthranilic acid dioxygenase",
+        "type": "Family",
+        "locations": [
+          [
+            2,
+            180
+          ],
+          [
+            4,
+            161
+          ],
+          [
+            4,
+            180
+          ],
+          [
+            6,
+            175
+          ],
+          [
+            10,
+            173
+          ]
+        ]
+      },
+      {
+        "id": "IPR011051",
+        "name": "RmlC-like cupin domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            1,
+            177
+          ]
+        ]
+      },
+      {
+        "id": "IPR014710",
+        "name": "PpnP-like, jelly roll fold",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            4,
+            192
+          ]
+        ]
+      }
+    ],
+    "label": "Catalyzes the oxidative ring opening of 3-hydroxyanthranilate to 2-amino-3-carboxymuconate semialdehyde, which spontaneously cyclizes to quinolinate.",
+    "existing_audit": {
+      "located": 2,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q7Z9L3",
+    "length": 405,
+    "entries": [
+      {
+        "id": "IPR001547",
+        "name": "Glycoside hydrolase, family 5",
+        "type": "Domain",
+        "locations": [
+          [
+            75,
+            302
+          ]
+        ]
+      },
+      {
+        "id": "IPR017853",
+        "name": "Glycoside hydrolase superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            20,
+            405
+          ]
+        ]
+      },
+      {
+        "id": "IPR050386",
+        "name": "Glycosyl Hydrolase 5 (Cellulase A)",
+        "type": "Family",
+        "locations": [
+          [
+            25,
+            398
+          ]
+        ]
+      }
+    ],
+    "label": "Participates in the metabolism of beta-glucan, the main structural component of the cell wall. It could also function biosynthetically as a transglycosylase (By similarity).",
+    "existing_audit": {
+      "located": 2,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q2LCP7",
+    "length": 414,
+    "entries": [
+      {
+        "id": "IPR001750",
+        "name": "NADH:quinone oxidoreductase/Mrp antiporter, transmembrane domain",
+        "type": "Domain",
+        "locations": [
+          [
+            15,
+            302
+          ]
+        ]
+      },
+      {
+        "id": "IPR003918",
+        "name": "NADH:ubiquinone oxidoreductase",
+        "type": "Family",
+        "locations": [
+          [
+            21,
+            40
+          ],
+          [
+            52,
+            76
+          ],
+          [
+            123,
+            147
+          ],
+          [
+            211,
+            230
+          ],
+          [
+            263,
+            289
+          ],
+          [
+            1,
+            405
+          ]
+        ]
+      },
+      {
+        "id": "IPR010227",
+        "name": "NADH-quinone oxidoreductase, chain M/4",
+        "type": "Family",
+        "locations": [
+          [
+            2,
+            405
+          ]
+        ]
+      }
+    ],
+    "label": "Core subunit of the mitochondrial membrane respiratory chain NADH dehydrogenase (Complex I) that is believed to belong to the minimal assembly required for catalysis. Complex I functions in the transfer of electrons from NADH to the respiratory chain. The immediate electron acceptor for the enzyme is believed to be ubiquinone (By similarity).",
+    "existing_audit": {
+      "located": 2,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q58771",
+    "length": 245,
+    "entries": [
+      {
+        "id": "IPR002877",
+        "name": "Ribosomal RNA methyltransferase, FtsJ domain",
+        "type": "Domain",
+        "locations": [
+          [
+            26,
+            206
+          ]
+        ]
+      },
+      {
+        "id": "IPR004512",
+        "name": "Ribosomal RNA methyltransferase E, gammaproteobacteria",
+        "type": "Family",
+        "locations": [
+          [
+            15,
+            206
+          ]
+        ]
+      },
+      {
+        "id": "IPR015507",
+        "name": "Ribosomal RNA large subunit methyltransferase E",
+        "type": "Family",
+        "locations": [
+          [
+            10,
+            207
+          ],
+          [
+            3,
+            218
+          ],
+          [
+            8,
+            209
+          ]
+        ]
+      },
+      {
+        "id": "IPR029063",
+        "name": "S-adenosyl-L-methionine-dependent methyltransferase superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            22,
+            215
+          ],
+          [
+            26,
+            207
+          ]
+        ]
+      }
+    ],
+    "label": "Specifically methylates the uridine in position 2552 of 23S rRNA at the 2'-O position of the ribose in the fully assembled 50S ribosomal subunit.",
+    "existing_audit": {
+      "located": 2,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "Q5LNU7",
+    "length": 419,
+    "entries": [
+      {
+        "id": "IPR011063",
+        "name": "tRNA(Ile)-lysidine/2-thiocytidine synthase, N-terminal",
+        "type": "Domain",
+        "locations": [
+          [
+            14,
+            206
+          ]
+        ]
+      },
+      {
+        "id": "IPR012094",
+        "name": "tRNA(Ile)-lysidine synthase",
+        "type": "Family",
+        "locations": [
+          [
+            11,
+            318
+          ],
+          [
+            20,
+            249
+          ]
+        ]
+      },
+      {
+        "id": "IPR012795",
+        "name": "tRNA(Ile)-lysidine synthase, N-terminal",
+        "type": "Domain",
+        "locations": [
+          [
+            26,
+            206
+          ],
+          [
+            25,
+            207
+          ]
+        ]
+      },
+      {
+        "id": "IPR014729",
+        "name": "Rossmann-like alpha/beta/alpha sandwich fold",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            14,
+            235
+          ]
+        ]
+      }
+    ],
+    "label": "Ligates lysine onto the cytidine present at position 34 of the AUA codon-specific tRNA(Ile) that contains the anticodon CAU, in an ATP-dependent manner. Cytidine is converted to lysidine, thus changing the amino acid specificity of the tRNA from methionine to isoleucine.",
+    "existing_audit": {
+      "located": 2,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "O57868",
+    "length": 253,
+    "entries": [
+      {
+        "id": "IPR002793",
+        "name": "Endonuclease NucS",
+        "type": "Family",
+        "locations": [
+          [
+            28,
+            238
+          ],
+          [
+            7,
+            245
+          ],
+          [
+            13,
+            234
+          ]
+        ]
+      },
+      {
+        "id": "IPR011856",
+        "name": "tRNA endonuclease-like domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            121,
+            233
+          ]
+        ]
+      },
+      {
+        "id": "IPR048301",
+        "name": "Endonuclease NucS, C-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            126,
+            247
+          ]
+        ]
+      },
+      {
+        "id": "IPR048302",
+        "name": "Endonuclease NucS, N-terminal PH-like domain",
+        "type": "Domain",
+        "locations": [
+          [
+            28,
+            120
+          ]
+        ]
+      },
+      {
+        "id": "IPR049173",
+        "name": "Endonuclease NucS, N-terminal domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            1,
+            120
+          ]
+        ]
+      }
+    ],
+    "label": "Cleaves both 3' and 5' ssDNA extremities of branched DNA structures.",
+    "existing_audit": {
+      "located": 2,
+      "n": 5
+    }
+  },
+  {
+    "protein_id": "Q8NQV0",
+    "length": 331,
+    "entries": [
+      {
+        "id": "IPR006283",
+        "name": "Thiamine-monophosphate kinase-like",
+        "type": "Family",
+        "locations": [
+          [
+            22,
+            331
+          ],
+          [
+            20,
+            331
+          ],
+          [
+            17,
+            331
+          ],
+          [
+            23,
+            331
+          ],
+          [
+            23,
+            307
+          ]
+        ]
+      },
+      {
+        "id": "IPR010918",
+        "name": "PurM-like, C-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            168,
+            262
+          ]
+        ]
+      },
+      {
+        "id": "IPR016188",
+        "name": "PurM-like, N-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            41,
+            154
+          ]
+        ]
+      },
+      {
+        "id": "IPR036676",
+        "name": "PurM-like, C-terminal domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            165,
+            331
+          ],
+          [
+            163,
+            310
+          ]
+        ]
+      },
+      {
+        "id": "IPR036921",
+        "name": "PurM-like, N-terminal domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            18,
+            156
+          ],
+          [
+            19,
+            154
+          ]
+        ]
+      }
+    ],
+    "label": "Catalyzes the ATP-dependent phosphorylation of thiamine- monophosphate (TMP) to form thiamine-pyrophosphate (TPP), the active form of vitamin B1.",
+    "existing_audit": {
+      "located": 2,
+      "n": 5
+    }
+  },
+  {
+    "protein_id": "Q62814",
+    "length": 300,
+    "entries": [
+      {
+        "id": "IPR003316",
+        "name": "E2F/DP family, winged-helix DNA-binding domain",
+        "type": "Domain",
+        "locations": [
+          [
+            7,
+            71
+          ],
+          [
+            5,
+            71
+          ]
+        ]
+      },
+      {
+        "id": "IPR015633",
+        "name": "E2F Family",
+        "type": "Family",
+        "locations": [
+          [
+            2,
+            293
+          ]
+        ]
+      },
+      {
+        "id": "IPR032198",
+        "name": "E2F transcription factor, CC-MB domain",
+        "type": "Domain",
+        "locations": [
+          [
+            88,
+            185
+          ],
+          [
+            83,
+            187
+          ]
+        ]
+      },
+      {
+        "id": "IPR036388",
+        "name": "Winged helix-like DNA-binding domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            1,
+            74
+          ]
+        ]
+      },
+      {
+        "id": "IPR036390",
+        "name": "Winged helix DNA-binding domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            5,
+            69
+          ]
+        ]
+      },
+      {
+        "id": "IPR037241",
+        "name": "E2F-DP heterodimerization region",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            84,
+            187
+          ]
+        ]
+      }
+    ],
+    "label": "Transcriptional activator that binds to E2F sites, these sites are present in the promoter of many genes whose products are involved in cell proliferation. May mediate growth factor-initiated signal transduction. It is likely involved in the early responses of resting cells to growth factor stimulation. Specifically required for multiciliate cell differentiation: together with MCIDAS and E2F5, binds and activate genes required for centriole biogenesis.",
+    "existing_audit": {
+      "located": 2,
+      "n": 6
+    }
+  },
+  {
+    "protein_id": "Q58719",
+    "length": 366,
+    "entries": [
+      {
+        "id": "IPR004843",
+        "name": "Calcineurin-like, phosphoesterase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            1,
+            189
+          ]
+        ]
+      },
+      {
+        "id": "IPR029052",
+        "name": "Metallo-dependent phosphatase-like",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            1,
+            247
+          ],
+          [
+            1,
+            298
+          ]
+        ]
+      },
+      {
+        "id": "IPR032885",
+        "name": "DNA double-strand break repair protein Mre11, archaea-type",
+        "type": "Family",
+        "locations": [
+          [
+            1,
+            363
+          ]
+        ]
+      },
+      {
+        "id": "IPR041796",
+        "name": "DNA double-strand break repair protein Mre11, N-terminal metallophosphatase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            2,
+            208
+          ]
+        ]
+      },
+      {
+        "id": "IPR050535",
+        "name": "DNA Repair and Maintenance Complex Component",
+        "type": "Family",
+        "locations": [
+          [
+            1,
+            327
+          ]
+        ]
+      },
+      {
+        "id": "IPR055244",
+        "name": "DNA double-strand break repair protein Mre11, C-terminal Rad50-binding domain, archaea",
+        "type": "Domain",
+        "locations": [
+          [
+            321,
+            364
+          ]
+        ]
+      }
+    ],
+    "label": "Part of the Rad50/Mre11 complex, which is involved in the early steps of DNA double-strand break (DSB) repair. The complex may facilitate opening of the processed DNA ends to aid in the recruitment of HerA and NurA. Mre11 binds to DSB ends and has both double-stranded 3'-5' exonuclease activity and single-stranded endonuclease activity.",
+    "existing_audit": {
+      "located": 2,
+      "n": 6
+    }
+  },
+  {
+    "protein_id": "Q96YR6",
+    "length": 387,
+    "entries": [
+      {
+        "id": "IPR004843",
+        "name": "Calcineurin-like, phosphoesterase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            5,
+            192
+          ]
+        ]
+      },
+      {
+        "id": "IPR029052",
+        "name": "Metallo-dependent phosphatase-like",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            5,
+            249
+          ],
+          [
+            6,
+            300
+          ]
+        ]
+      },
+      {
+        "id": "IPR032885",
+        "name": "DNA double-strand break repair protein Mre11, archaea-type",
+        "type": "Family",
+        "locations": [
+          [
+            4,
+            381
+          ]
+        ]
+      },
+      {
+        "id": "IPR041796",
+        "name": "DNA double-strand break repair protein Mre11, N-terminal metallophosphatase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            6,
+            214
+          ]
+        ]
+      },
+      {
+        "id": "IPR050535",
+        "name": "DNA Repair and Maintenance Complex Component",
+        "type": "Family",
+        "locations": [
+          [
+            4,
+            351
+          ]
+        ]
+      },
+      {
+        "id": "IPR053459",
+        "name": "DNA Double-Strand Break Repair Mre11/Rad50 Complex",
+        "type": "Family",
+        "locations": [
+          [
+            5,
+            380
+          ]
+        ]
+      }
+    ],
+    "label": "Part of the Rad50/Mre11 complex, which is involved in the early steps of DNA double-strand break (DSB) repair. The complex may facilitate opening of the processed DNA ends to aid in the recruitment of HerA and NurA. Mre11 binds to DSB ends and has both double-stranded 3'-5' exonuclease activity and single-stranded endonuclease activity.",
+    "existing_audit": {
+      "located": 2,
+      "n": 6
+    }
+  },
+  {
+    "protein_id": "P0DOD0",
+    "length": 210,
+    "entries": [
+      {
+        "id": "IPR000427",
+        "name": "Papillomavirus E2, C-terminal",
+        "type": "Domain",
+        "locations": [
+          [
+            131,
+            207
+          ]
+        ]
+      },
+      {
+        "id": "IPR012677",
+        "name": "Nucleotide-binding alpha-beta plait domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            126,
+            209
+          ]
+        ]
+      },
+      {
+        "id": "IPR035975",
+        "name": "E2/EBNA1, C-terminal",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            117,
+            209
+          ]
+        ]
+      }
+    ],
+    "label": "Plays a role in limiting the replication of viral DNA in keratinocytes. Recruits the host NCoR/SMRT complex to viral replication foci to mediate repression of both viral replication and transcription.",
+    "existing_audit": {
+      "located": 1,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q7V610",
+    "length": 378,
+    "entries": [
+      {
+        "id": "IPR001708",
+        "name": "Membrane insertase YidC/ALB3/OXA1/COX18",
+        "type": "Family",
+        "locations": [
+          [
+            12,
+            342
+          ]
+        ]
+      },
+      {
+        "id": "IPR028055",
+        "name": "Membrane insertase YidC/Oxa/ALB, C-terminal",
+        "type": "Domain",
+        "locations": [
+          [
+            16,
+            119
+          ],
+          [
+            241,
+            338
+          ],
+          [
+            23,
+            337
+          ]
+        ]
+      },
+      {
+        "id": "IPR047196",
+        "name": "Membrane insertase YidC/ALB, C-terminal",
+        "type": "Domain",
+        "locations": [
+          [
+            25,
+            338
+          ]
+        ]
+      }
+    ],
+    "label": "Required for the insertion and/or proper folding and/or complex formation of integral membrane proteins into the membrane. Involved in integration of membrane proteins that insert both dependently and independently of the Sec translocase complex, as well as at least some lipoproteins. Aids folding of multispanning membrane proteins (By similarity). Probably also aids protein insertion, folding and/or assembly of membrane complexes destined for the thylakoid.",
+    "existing_audit": {
+      "located": 1,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q9D531",
+    "length": 156,
+    "entries": [
+      {
+        "id": "IPR012336",
+        "name": "Thioredoxin-like fold",
+        "type": "Domain",
+        "locations": [
+          [
+            26,
+            124
+          ]
+        ]
+      },
+      {
+        "id": "IPR029519",
+        "name": "Nucleoredoxin-like protein 2",
+        "type": "Family",
+        "locations": [
+          [
+            1,
+            156
+          ],
+          [
+            10,
+            144
+          ]
+        ]
+      },
+      {
+        "id": "IPR036249",
+        "name": "Thioredoxin-like superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            2,
+            146
+          ],
+          [
+            9,
+            126
+          ]
+        ]
+      }
+    ],
+    "label": "May be involved in the maintenance of both the function and the viability of sensory neurons, including photoreceptors and olfactory neurons. In the retina, isoform 1 may be required for rod function and isoform 2 for cone viability and function.",
+    "existing_audit": {
+      "located": 1,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q883F1",
+    "length": 146,
+    "entries": [
+      {
+        "id": "IPR004029",
+        "name": "UreE urease accessory, N-terminal",
+        "type": "Domain",
+        "locations": [
+          [
+            19,
+            81
+          ],
+          [
+            16,
+            78
+          ]
+        ]
+      },
+      {
+        "id": "IPR012406",
+        "name": "Urease accessory protein UreE",
+        "type": "Family",
+        "locations": [
+          [
+            2,
+            144
+          ],
+          [
+            3,
+            135
+          ],
+          [
+            2,
+            144
+          ]
+        ]
+      },
+      {
+        "id": "IPR036118",
+        "name": "UreE urease accessory, N-terminal domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            6,
+            82
+          ]
+        ]
+      }
+    ],
+    "label": "Involved in urease metallocenter assembly. Binds nickel. Probably functions as a nickel donor during metallocenter assembly.",
+    "existing_audit": {
+      "located": 1,
+      "n": 3
+    }
+  },
+  {
+    "protein_id": "Q9A716",
+    "length": 280,
+    "entries": [
+      {
+        "id": "IPR010415",
+        "name": "LpxI, C-terminal",
+        "type": "Domain",
+        "locations": [
+          [
+            135,
+            271
+          ]
+        ]
+      },
+      {
+        "id": "IPR041255",
+        "name": "LpxI N-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            3,
+            131
+          ]
+        ]
+      },
+      {
+        "id": "IPR043167",
+        "name": "LpxI, C-terminal domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            130,
+            280
+          ]
+        ]
+      },
+      {
+        "id": "IPR053174",
+        "name": "UDP-2,3-diacylglucosamine pyrophosphatase LpxI",
+        "type": "Family",
+        "locations": [
+          [
+            3,
+            275
+          ]
+        ]
+      }
+    ],
+    "label": "Hydrolyzes the pyrophosphate bond of UDP-2,3- diacylglucosamine to form 2,3-diacylglucosamine 1-phosphate (lipid X) and UMP by catalyzing the attack of water at the beta-P atom. Involved in the biosynthesis of lipid A, a phosphorylated glycolipid that anchors the lipopolysaccharide to the outer membrane of the cell. Can functionally complement lpxH deficiency in E.coli. Cannot use CDP- diacylglycerol as substrate.",
+    "existing_audit": {
+      "located": 1,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "Q8DMX7",
+    "length": 276,
+    "entries": [
+      {
+        "id": "IPR010982",
+        "name": "Lambda repressor-like, DNA-binding domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            2,
+            111
+          ],
+          [
+            2,
+            69
+          ]
+        ]
+      },
+      {
+        "id": "IPR025194",
+        "name": "Cytoskeleton protein RodZ-like, C-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            206,
+            263
+          ]
+        ]
+      },
+      {
+        "id": "IPR048211",
+        "name": "Cytoskeleton protein RodZ-like",
+        "type": "Family",
+        "locations": [
+          [
+            4,
+            274
+          ]
+        ]
+      },
+      {
+        "id": "IPR050400",
+        "name": "Bacterial Cytoskeleton RodZ",
+        "type": "Family",
+        "locations": [
+          [
+            2,
+            276
+          ]
+        ]
+      }
+    ],
+    "label": "Cytoskeletal protein that is involved in cell-shape control through regulation of the length of the long axis (By similarity). Probably part of the elongasome which synthesizes peripheral peptidoglycan (Probable).",
+    "existing_audit": {
+      "located": 1,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "Q5NP67",
+    "length": 297,
+    "entries": [
+      {
+        "id": "IPR002060",
+        "name": "Squalene/phytoene synthase",
+        "type": "Family",
+        "locations": [
+          [
+            31,
+            280
+          ],
+          [
+            32,
+            289
+          ]
+        ]
+      },
+      {
+        "id": "IPR008949",
+        "name": "Isoprenoid synthase domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            28,
+            271
+          ],
+          [
+            32,
+            295
+          ]
+        ]
+      },
+      {
+        "id": "IPR017827",
+        "name": "Hydroxysqualene synthase HpnC",
+        "type": "Family",
+        "locations": [
+          [
+            29,
+            291
+          ]
+        ]
+      },
+      {
+        "id": "IPR033904",
+        "name": "Trans-isoprenyl diphosphate synthases, head-to-head",
+        "type": "Domain",
+        "locations": [
+          [
+            31,
+            282
+          ]
+        ]
+      }
+    ],
+    "label": "Involved in the biosynthesis of the hopanoid precursor squalene (SQ) from farnesyl diphosphate (FPP). Catalyzes the second step, the conversion of presqualene diphosphate (PSPP) to hydroxysqualene (HSQ).",
+    "existing_audit": {
+      "located": 1,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "P96716",
+    "length": 237,
+    "entries": [
+      {
+        "id": "IPR005702",
+        "name": "Tyrosine-protein kinase Wzc-like, C-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            27,
+            229
+          ],
+          [
+            27,
+            216
+          ]
+        ]
+      },
+      {
+        "id": "IPR025669",
+        "name": "AAA domain",
+        "type": "Domain",
+        "locations": [
+          [
+            46,
+            181
+          ]
+        ]
+      },
+      {
+        "id": "IPR027417",
+        "name": "P-loop containing nucleoside triphosphate hydrolase",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            1,
+            235
+          ],
+          [
+            44,
+            217
+          ]
+        ]
+      },
+      {
+        "id": "IPR050445",
+        "name": "Bacterial polysaccharide biosynthesis and export",
+        "type": "Family",
+        "locations": [
+          [
+            24,
+            217
+          ]
+        ]
+      }
+    ],
+    "label": "May be involved in the regulation of capsular polysaccharide biosynthesis. Autophosphorylates in vitro. Phosphorylates and activates in vitro two UDP-glucose dehydrogenases, YwqF and TuaD, as well as the DNA-binding proteins Ssb and SsbB.",
+    "existing_audit": {
+      "located": 1,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "Q9SEZ4",
+    "length": 330,
+    "entries": [
+      {
+        "id": "IPR001005",
+        "name": "SANT/Myb domain",
+        "type": "Domain",
+        "locations": [
+          [
+            107,
+            153
+          ],
+          [
+            159,
+            201
+          ],
+          [
+            102,
+            153
+          ],
+          [
+            154,
+            204
+          ],
+          [
+            106,
+            155
+          ],
+          [
+            158,
+            206
+          ],
+          [
+            110,
+            151
+          ],
+          [
+            161,
+            201
+          ]
+        ]
+      },
+      {
+        "id": "IPR009057",
+        "name": "Homeodomain-like superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            105,
+            200
+          ]
+        ]
+      },
+      {
+        "id": "IPR017930",
+        "name": "Myb domain",
+        "type": "Domain",
+        "locations": [
+          [
+            102,
+            153
+          ],
+          [
+            154,
+            208
+          ]
+        ]
+      },
+      {
+        "id": "IPR050560",
+        "name": "Transcription factors Myb-like",
+        "type": "Family",
+        "locations": [
+          [
+            87,
+            223
+          ]
+        ]
+      }
+    ],
+    "label": "Probable transcription factor that involved in boundary specification, meristem initiation and maintenance, and organ patterning. Functions in both lateral organ separation and axillary meristem formation.",
+    "existing_audit": {
+      "located": 1,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "Q06GV7",
+    "length": 173,
+    "entries": [
+      {
+        "id": "IPR001063",
+        "name": "Large ribosomal subunit protein uL22",
+        "type": "Family",
+        "locations": [
+          [
+            17,
+            119
+          ],
+          [
+            14,
+            118
+          ]
+        ]
+      },
+      {
+        "id": "IPR005727",
+        "name": "Large ribosomal subunit protein uL22, bacterial/chloroplast-type",
+        "type": "Family",
+        "locations": [
+          [
+            12,
+            121
+          ],
+          [
+            16,
+            117
+          ]
+        ]
+      },
+      {
+        "id": "IPR036394",
+        "name": "Ribosomal protein uL22 superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            9,
+            141
+          ],
+          [
+            6,
+            121
+          ]
+        ]
+      },
+      {
+        "id": "IPR047867",
+        "name": "Large ribosomal subunit protein uL22, bacteria/organella",
+        "type": "Family",
+        "locations": [
+          [
+            5,
+            159
+          ]
+        ]
+      }
+    ],
+    "label": "This protein binds specifically to 23S rRNA. The globular domain of the protein is located near the polypeptide exit tunnel on the outside of the subunit, while an extended beta-hairpin is found that lines the wall of the exit tunnel in the center of the 70S ribosome.",
+    "existing_audit": {
+      "located": 1,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "A0A0H2URH2",
+    "length": 398,
+    "entries": [
+      {
+        "id": "IPR002495",
+        "name": "Glycosyl transferase, family 8",
+        "type": "Family",
+        "locations": [
+          [
+            5,
+            231
+          ]
+        ]
+      },
+      {
+        "id": "IPR029044",
+        "name": "Nucleotide-diphospho-sugar transferases",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            3,
+            250
+          ],
+          [
+            5,
+            251
+          ]
+        ]
+      },
+      {
+        "id": "IPR050748",
+        "name": "Glycosyltransferase 8 domain-containing",
+        "type": "Family",
+        "locations": [
+          [
+            5,
+            245
+          ]
+        ]
+      },
+      {
+        "id": "IPR063483",
+        "name": "GftB/GlyA-F, C-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            272,
+            394
+          ]
+        ]
+      }
+    ],
+    "label": "May be involved in the polymorphic O-glycosylation of the serine-rich repeat protein PsrP. Has hydrolytic activity against UDP- galactose and to a lesser extent against UDP-glucose; no glycosyltransferase activity has been seen with tested substrates.",
+    "existing_audit": {
+      "located": 1,
+      "n": 4
+    }
+  },
+  {
+    "protein_id": "P55351",
+    "length": 292,
+    "entries": [
+      {
+        "id": "IPR002060",
+        "name": "Squalene/phytoene synthase",
+        "type": "Family",
+        "locations": [
+          [
+            14,
+            261
+          ],
+          [
+            13,
+            274
+          ]
+        ]
+      },
+      {
+        "id": "IPR008949",
+        "name": "Isoprenoid synthase domain superfamily",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            11,
+            267
+          ],
+          [
+            15,
+            273
+          ]
+        ]
+      },
+      {
+        "id": "IPR017827",
+        "name": "Hydroxysqualene synthase HpnC",
+        "type": "Family",
+        "locations": [
+          [
+            13,
+            267
+          ]
+        ]
+      },
+      {
+        "id": "IPR033904",
+        "name": "Trans-isoprenyl diphosphate synthases, head-to-head",
+        "type": "Domain",
+        "locations": [
+          [
+            8,
+            262
+          ]
+        ]
+      },
+      {
+        "id": "IPR044843",
+        "name": "Trans-isoprenyl diphosphate synthases, bacterial-type",
+        "type": "Family",
+        "locations": [
+          [
+            13,
+            274
+          ]
+        ]
+      }
+    ],
+    "label": "Involved in the biosynthesis of the hopanoid precursor squalene (SQ) from farnesyl diphosphate (FPP). Catalyzes the second step, the conversion of presqualene diphosphate (PSPP) to hydroxysqualene (HSQ).",
+    "existing_audit": {
+      "located": 1,
+      "n": 5
+    }
+  },
+  {
+    "protein_id": "Q980J9",
+    "length": 189,
+    "entries": [
+      {
+        "id": "IPR003029",
+        "name": "S1 domain",
+        "type": "Domain",
+        "locations": [
+          [
+            66,
+            142
+          ],
+          [
+            64,
+            140
+          ]
+        ]
+      },
+      {
+        "id": "IPR012340",
+        "name": "Nucleic acid-binding, OB-fold",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            61,
+            146
+          ],
+          [
+            67,
+            179
+          ]
+        ]
+      },
+      {
+        "id": "IPR025721",
+        "name": "Exosome complex component, N-terminal domain",
+        "type": "Domain",
+        "locations": [
+          [
+            7,
+            41
+          ]
+        ]
+      },
+      {
+        "id": "IPR030850",
+        "name": "Exosome complex component Csl4, archaea",
+        "type": "Family",
+        "locations": [
+          [
+            7,
+            185
+          ],
+          [
+            7,
+            184
+          ]
+        ]
+      },
+      {
+        "id": "IPR039771",
+        "name": "Exosome complex component Csl4",
+        "type": "Family",
+        "locations": [
+          [
+            3,
+            182
+          ]
+        ]
+      }
+    ],
+    "label": "Non-catalytic component of the exosome, which is a complex involved in RNA degradation. Increases the RNA binding and the efficiency of RNA degradation. Helpful for the interaction of the exosome with A-poor RNAs.",
+    "existing_audit": {
+      "located": 1,
+      "n": 5
+    }
+  },
+  {
+    "protein_id": "P62131",
+    "length": 372,
+    "entries": [
+      {
+        "id": "IPR004843",
+        "name": "Calcineurin-like, phosphoesterase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            1,
+            193
+          ]
+        ]
+      },
+      {
+        "id": "IPR029052",
+        "name": "Metallo-dependent phosphatase-like",
+        "type": "Homologous_superfamily",
+        "locations": [
+          [
+            1,
+            252
+          ],
+          [
+            1,
+            288
+          ]
+        ]
+      },
+      {
+        "id": "IPR032885",
+        "name": "DNA double-strand break repair protein Mre11, archaea-type",
+        "type": "Family",
+        "locations": [
+          [
+            1,
+            360
+          ]
+        ]
+      },
+      {
+        "id": "IPR041796",
+        "name": "DNA double-strand break repair protein Mre11, N-terminal metallophosphatase domain",
+        "type": "Domain",
+        "locations": [
+          [
+            3,
+            218
+          ]
+        ]
+      },
+      {
+        "id": "IPR050535",
+        "name": "DNA Repair and Maintenance Complex Component",
+        "type": "Family",
+        "locations": [
+          [
+            1,
+            341
+          ]
+        ]
+      }
+    ],
+    "label": "Part of the Rad50/Mre11 complex, which is involved in the early steps of DNA double-strand break (DSB) repair. The complex may facilitate opening of the processed DNA ends to aid in the recruitment of HerA and NurA. Mre11 binds to DSB ends and has both double-stranded 3'-5' exonuclease activity and single-stranded endonuclease activity.",
+    "existing_audit": {
+      "located": 1,
+      "n": 5
+    }
+  }
+]
